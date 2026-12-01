@@ -1,0 +1,29 @@
+# IDE
+.idea/
+.vscode/
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+venv/
+
+# Test and tooling output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.log
+
+# Package build output
+dist/
+build/
+*.egg-info/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+
