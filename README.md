@@ -5,7 +5,7 @@
 ## 安装
 
 ```bash
-pip install "git+https://github.com/<owner>/glassnode-web-client.git"
+pip install "git+https://github.com/lucidopcode/glassnode-web-client.git"
 ```
 
 
